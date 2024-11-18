@@ -13,13 +13,13 @@ protected override void Update(GameObject currentInstance){
 ```
 
 Here, write your own custom logic! Current methods defined for GameObject are only a few though, listed here
-• Position (Vector3)
-• Rotation (float)
-• Scale (float)
-• _Texture (my Texture class)
-• physicsType (string, not implemented yet)
-• Name (string)
-• ID (an ID for the GameObject to use specifically to delete the object from the scene)
+* Position (Vector3)
+* Rotation (float)
+* Scale (float)
+* _Texture (my Texture class)
+* physicsType (string, not implemented yet)
+* Name (string)
+* ID (an ID for the GameObject to use specifically to delete the object from the scene)
 
 Next, to actually attach the script to a GameObject, use the custom attribute I have defined.
 ```

@@ -19,6 +19,7 @@ Next, add some objects to the array. We will be using cube.obj for this example 
         {
             "mesh": "obj",
             "file": "../../../cube.obj",
+            "name": "cube"
             "position": [0, 0, 0],
             "rotation": 0,
             "scale": 2,
@@ -38,6 +39,7 @@ Add some lighting to the scene. The whole thing should look like
         {
             "mesh": "obj",
             "file": "../../../cube.obj",
+            "name": "cube"
             "position": [0, 0, 0],
             "rotation": 0,
             "scale": 2,

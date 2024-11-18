@@ -1,0 +1,5 @@
+# Creating your own 3D models to use in Catalyst Engine
+
+Firstly, make sure you have a 3D modelling software. I personally use Blender, which you can download [here](https://blender.org). Secondly, I would recommend learning the basics to your 3D software of choice. There are a lot of tutorials out there, especially on YouTube. Create any 3D model you want. Use whichever software you use to create UVs. If using Blender, use UV unwrap or smart UV project (most common), but you can also use Project from view. Press U to create UVs. After creating UVs, export your model specifically as the obj file format. I may add other formats in the future but it's easiest to just use OBJs.
+
+Next, add your OBJ file to the OBJs folder and update your scene.json file (or whatever you named it) accordingly. Add a texture, defined in the texture dictionary of Scene.cs, or maybe I will make it use paths in the future. If you now apply the texture, it should work. If you would like to use multiple textures too, I would consider learning albedo baking and maps.

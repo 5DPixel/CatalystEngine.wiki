@@ -29,3 +29,30 @@ Next, add some objects to the array. We will be using cube.obj for this example 
     ]
 }
 ```
+
+Add some lighting to the scene. The whole thing should look like
+
+```json
+{
+    "objects": [
+        {
+            "mesh": "obj",
+            "file": "../../../cube.obj",
+            "position": [0, 0, 0],
+            "rotation": 0,
+            "scale": 2,
+            "texture": "texture",
+            "mass": 1,
+            "physics": 0
+        }
+    ],
+
+    "lights": [
+        {
+            "type": "default",
+            "position": [1, 4, 0],
+            "color": [1, 1, 1]
+        }
+    ]
+}
+```

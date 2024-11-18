@@ -56,3 +56,13 @@ Add some lighting to the scene. The whole thing should look like
     ]
 }
 ```
+
+Finally, add another array called "settings" after the first two. It should look like
+```
+{
+    "settings": {
+        "gravity": -9.81, // Default, because Earth's gravity is -9.81m/s^2
+        "ambient": 0.5
+    }
+}
+```

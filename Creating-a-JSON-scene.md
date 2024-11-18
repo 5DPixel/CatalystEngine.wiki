@@ -9,7 +9,6 @@ Inside the Scenes folder, create a file called whatever you want but make sure t
     ]
 }`
 . Next, add some objects. 
-
 `
 {
     "objects": [

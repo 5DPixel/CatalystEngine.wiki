@@ -26,3 +26,18 @@ Next, to actually attach the script to a GameObject, use the custom attribute I 
 [ApplyToName("the name of your gameobject")]
 ```
 This makes sure your code will only apply to a gameobject with that name, if no name is specified the code will not execute.
+
+To actually run the code:
+In window.cs, use the static class ScriptManager's method QueueScript, with an instance of your script class,
+```
+ScriptManager.QueueScript(new myScript());
+```
+To start all scripts currently queued for execution, which will be in OnLoad as well as QueueScript,
+```
+ScriptManager.StartAllScripts();
+```
+To update all scripts, in OnUpdateFrame write:
+```
+ScriptManager.UpdateAllScripts();
+```
+The UpdateAllScripts() and StartAllScripts() methods should already be called.

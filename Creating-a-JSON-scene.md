@@ -58,7 +58,7 @@ Add some lighting to the scene. The whole thing should look like
 ```
 
 Finally, add another array called "settings" after the first two. It should look like
-```
+```json
 {
     "settings": {
         "gravity": -9.81, // Default, because Earth's gravity is -9.81m/s^2
@@ -66,3 +66,23 @@ Finally, add another array called "settings" after the first two. It should look
     }
 }
 ```
+
+I will now explain what each of these properties are, though quite self-explanatory so feel free to skip ahead.
+
+• mesh defines the type of object (so far only mesh exists)
+• file defines the file path of the obj model to render
+• position defines the position in 3D space of the obj model, Y representing up here
+• rotation defining the rotation in 3D space of the obj model. So far only a float value.
+• scale defining the scale of the model. So far only a float value too.
+• texture defining the texture of the model
+• mass defining the mass of the model (1 = default)
+• physics defining whether it is a rigidbody (physics not implemented yet), 0 means no physics
+
+lights:
+• type defining the type of light
+• position defining the position of the light source
+• color defining the color of the light source
+
+settings:
+• ambient defining the strength of ambient world lighting
+• gravity defining the gravity of objects falling (default is -9.81 or -9.81m/s^2)

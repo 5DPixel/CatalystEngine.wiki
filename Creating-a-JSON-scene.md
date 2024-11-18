@@ -10,3 +10,22 @@ Inside the Scenes folder, create a file called whatever you want but make sure t
     ]
 }
 ```
+
+Next, add some objects to the array. We will be using cube.obj for this example but feel free to use any obj model you want
+
+```json
+{
+    "objects": [
+        {
+            "mesh": "obj",
+            "file": "../../../cube.obj",
+            "position": [0, 0, 0],
+            "rotation": 0,
+            "scale": 2,
+            "texture": "texture",
+            "mass": 1,
+            "physics": 0
+        }
+    ]
+}
+```

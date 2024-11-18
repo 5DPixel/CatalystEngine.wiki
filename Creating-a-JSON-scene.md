@@ -61,7 +61,7 @@ Finally, add another array called "settings" after the first two. It should look
 ```json
 {
     "settings": {
-        "gravity": -9.81, // Default, because Earth's gravity is -9.81m/s^2
+        "gravity": -9.81,
         "ambient": 0.5
     }
 }
@@ -85,4 +85,4 @@ lights:
 
 settings:
 • ambient defining the strength of ambient world lighting
-• gravity defining the gravity of objects falling (default is -9.81 or -9.81m/s^2)
+• gravity defining the gravity of objects falling (default is -9.81 or -9.81m/s^2, Earth's gravity for reference)
